@@ -56,6 +56,12 @@ Claude never deletes anything. During setup it doesn't touch your leads, deals o
 
 ## What's new
 
+### 1.2.0
+- **Files can be links.** On a deal or lead, Claude can add a link to the client's SharePoint, Google Drive or Dropbox folder, upload a file, or both, using the new **Add or link files** tab.
+- **Margin % rule.** Automations can now check the deal's margin as a percentage, not just in pounds.
+- **Source contact websites.** Claude asks for and records a source contact's website.
+- Follows the updated deal page: action tabs at the top, and History filtered by tabs.
+
 ### 1.1.0
 - **Leads and deals.** Ask Claude to add a lead, link it to an existing customer or create a new one, and convert it to a deal. It can also create deals directly, move them, mark them Won or Lost, reopen them, and add notes, follow-ups, meetings, files and watchers. Every change is listed for you to approve first.
 - **Leads from a spreadsheet.** Point Claude at a CSV or Excel file. It shows a preview, skips likely duplicates, and adds the rest once you approve.

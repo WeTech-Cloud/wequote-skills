@@ -111,25 +111,29 @@ The **Quote** card: **Create**, **Link quote**, or **View N Quotes**. "Link a cu
 
 ## 4. Activity panel (deal page and lead drawer)
 
-Tabs: **Notes** · **Meetings** · **Files**.
+The tabs along the top are actions: **Add note** · **Book meeting** · **Add or link files**. Everything already on the record is under **History**.
 
 ### Add a note
-1. **Notes** → "Add a note". Type the note; `@` mentions a user (they get notified).
+1. **Add note**. Type the note; `@` mentions a user (they get notified).
 2. Optional **Follow-up**: **Set follow-up date**, and **Assigned to:** a user ("for Anyone" by default).
 3. Click **Save note**.
 
 ### Schedule a meeting
-1. **Meetings** → **Schedule a meeting**. It books into the Workhub calendar.
+1. **Book meeting**. With Workhub on, click **Open the calendar** and book it there; otherwise fill in the form.
 2. Fields: title, date and time, duration (**30 min**, **45 min**, **1 hour**, **1.5 hours**, **2 hours**), type (**On site** / **Call** / **Video**), location, **Meeting members:** and agenda.
 3. Click **Schedule meeting**.
 
 Meeting members are notified, so confirm the invite list in the change list.
 
-### Attach a file
-**Files** → **Attach a file** → **Choose a file**. "PDFs, documents, spreadsheets and images up to 20 MB." Use only a path the user gave you.
+### Add a file or a link
+1. **Add or link files**. Optional **Name (optional)**.
+2. A link in the link box (SharePoint, Google Drive, Dropbox…), a file through **Choose a file**, or both. "PDFs, documents, spreadsheets and images up to 20 MB." A link without `https://` gets it added.
+3. Click **Add**. Nothing is saved until **Add** is clicked.
+
+Use only a path or link the user gave you. A link counts as the file when an automation asked for one.
 
 ### Needs your attention
 Items "Holding this deal" (required work from automations) show **Mark as done**. Only mark something done when the user says the work really was done.
 
 ### History
-Filters: source (**Any source**, **Manual**, **Quote-driven**, **Automation-driven**, **Portal-driven**, **Background task**), person (**Everyone**), type (**All activity**, **Notes**, **Meetings**, **Files**, **Changes**, **Automation**). Use **Automation** to check whether an automation ran on this record.
+Tabs: **All**, **Notes**, **Meetings**, **Files** (each with a count), **Changes**, **Automation**. Filters: source (**Any source**, **Manual**, **Quote-driven**, **Automation-driven**, **Portal-driven**, **Background task**) and person (**Everyone**). Use the **Automation** tab to check whether an automation ran on this record.

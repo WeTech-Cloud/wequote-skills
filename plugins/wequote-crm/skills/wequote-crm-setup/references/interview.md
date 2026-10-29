@@ -60,7 +60,7 @@ Then ask one context question that shapes the defaults:
 
 1. "Your lead sources are: <list>. Add or rename any?"
    - Don't offer deletion. If asked, tell the admin where to do it.
-2. "Do you have named referrers or partners to record as source contacts?" For each, ask: source, name, company, email, phone.
+2. "Do you have named referrers or partners to record as source contacts?" For each, ask: source, name, company, website, email, phone.
 
 ## E. Pipelines
 

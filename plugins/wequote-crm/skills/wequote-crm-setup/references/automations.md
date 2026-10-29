@@ -20,7 +20,8 @@ Automations are processed on a schedule, roughly every 15 minutes.
 |---|---|---|
 | **The deal has a label** | Label (one or more CRM labels) | Yes if any of them is on the deal |
 | **The deal is worth** | Compares as (**is exactly / is at least / is no more than / is between**), Amount (+ **and** for between) | |
-| **The deal's margin is** | same as above | |
+| **The deal's margin is** | same as above | Margin in £ |
+| **The deal's margin % is** | same as above, amounts in % | Highest margin % among the live quotes, to 1 decimal place |
 | **Does this deal need a site visit?** | none | Asks on the deal and waits for someone to answer, then goes down Yes or No |
 | **The deal's invoices are paid** | none | |
 

@@ -67,7 +67,7 @@ The same panel also appears on Deals → Deal sources.
 - **Add a contact:** click **Add source contact**. This opens **Add source contact**:
   - **Lead source**: a select.
   - **Contact name**: required.
-  - **Company**, **Email**, **Phone**: optional.
+  - **Company**, **Website**, **Email**, **Phone**: optional. A website without `https://` gets it added.
   - Click **Add contact**.
 - Verify: the source shows in the rail, and the contact shows in the source's list.
 
